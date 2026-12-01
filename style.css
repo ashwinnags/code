@@ -1,0 +1,154 @@
+/* MyAvera shared stylesheet: used by index.html and diagnostics.html */
+/* ================= 1. HOME PAGE STYLES (original, unchanged) ================= */
+  /* Only things Bootstrap can't do on its own */
+  :root{--ma-navy:#064B8F;--ma-sky:#E3F3FC;--ma-teal:#1b9a8a;--ma-green:#2f9e44;--ma-ink:#1b2430; --text-secondary:#526579}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ma-ink);background:#fff}
+  .bg-sky{background:var(--ma-sky)}
+  .btn-navy{background:var(--ma-navy);color:#fff;border:0}
+  .btn-navy:hover,.btn-navy:focus{background:#083a75;color:#fff}
+  .text-navy{color:var(--ma-navy)}
+  .text-second{color:var(--text-secondary)}
+  .logo{font-weight:700;font-size:1.7rem;color:var(--ma-navy);letter-spacing:-.5px}
+  .logo span{color:var(--ma-teal)}
+  .page-wrap{padding-left:30px;padding-right:30px} /* 30px page margin */
+  .topnav .nav-link{color:#526579;font-weight:500;font-size:.95rem;padding:.5rem 24px .5rem 0} /* 24px right padding only */
+  .topnav .nav-link:hover,.topnav .nav-link.active{color:var(--ma-navy)}
+  /* Sticky header (logo bar + main navigation) on desktop */
+header.bg-white{position:sticky;top:0;z-index:1030;box-shadow:0 2px 8px rgba(6,75,143,.08)}
+@media(max-width:991px){header.bg-white{position:static}}
+  .hero-card{border-radius:.5rem;position:relative;overflow:hidden;color:var(--ma-ink);height:100%;background:#fff}
+  .hero-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0} /* no overlay: image shown at full strength */
+  .hero-card .body{position:relative;z-index:1;min-height:320px;padding:1.25rem;display:flex;flex-direction:column}
+  .hero-card h2{font-size:1.45rem;font-weight:600;color:var(--ma-navy)}
+  .hero-card .body .btn{margin-top:auto} /* CTA pinned to the bottom edge of the card */
+  /* Hero carousel: scroll-snap track + arrow buttons */
+  .hero-track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+  .hero-track::-webkit-scrollbar{display:none}
+  .hero-slide{flex:0 0 100%;scroll-snap-align:start}
+  @media(min-width:576px){.hero-slide{flex-basis:calc(50% - .5rem)}}
+  @media(min-width:992px){.hero-slide{flex-basis:calc(33.333% - .67rem)}}
+  @media(min-width:1200px){.hero-slide{flex-basis:calc(20% - .8rem)}}
+  .hero-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:40px;height:40px;border-radius:50%;padding:0;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+  .hero-nav.prev{left:8px}.hero-nav.next{right:8px}
+  .pslide{flex:0 0 100%;scroll-snap-align:start}@media(min-width:768px){.pslide{flex-basis:calc(50% - .5rem)}}
+  .pslide img{width:100%;height:340px;object-fit:cover;border-radius:.35rem}
+  .promo-car .carousel-control-prev,.promo-car .carousel-control-next{width:auto;padding:0 .5rem}
+  .promo-car .carousel-control-prev-icon,.promo-car .carousel-control-next-icon{background-color:rgba(11,74,148,.85);border-radius:50%;background-size:50%;width:36px;height:36px}
+  .tile .sub.offer{font-size:13px;font-weight:500}
+  .hero-card .price{color:var(--ma-navy);font-weight:600;font-size:16px}
+  .panel{display:flex;flex-direction:column;border:1px solid #cfe0ee;border-radius:.4rem;background:#fff;padding:.5rem;height:100%}
+  .panel>h3{font-size:1.15rem;font-weight:600;padding:.25rem .25rem .5rem;margin:0}
+  /* Remove Bootstrap's default focus/active glow and border colour change */
+  .form-control:focus,.form-select:focus,.form-control:active,.form-select:active,
+  .btn:focus,.btn:active,.btn:focus-visible,.btn-check:focus+.btn,.navbar-toggler:focus{box-shadow:none!important;outline:0!important}
+  .form-control:focus,.form-select:focus{border-color:var(--bs-border-color);background-color:var(--bs-body-bg)}
+
+
+  /* Text typed into inputs and selects (Quick Book, Transport) */
+.panel form .form-control,
+.panel form .form-select { color:#526579; }
+
+/* Placeholder text, e.g. "Pickup location" */
+.form-control::placeholder { color:#8a97a6; }
+
+/* Intro line above the fields */
+.panel form p { color:#4a5a6a; }
+
+/* Icons beside the fields */
+.input-group-text { color:#0b4a94; }
+
+/* Header location and search boxes */
+.hdr .form-control { color:#0b4a94; }
+
+/* Button text */
+.btn-navy { color:#fff; }
+  .bg-sky.form-control:focus,.bg-sky.form-select:focus{background-color:var(--ma-sky);border-color:transparent}
+  .panel{font-size:15px; font-weight:500}
+  .panel .small,.panel .form-control-sm,.panel .form-select-sm,.panel .btn-sm{font-size:15px}
+  .tile{border:1px solid #d8e4ee;border-radius:.35rem;padding:.4rem;font-size:15px;height:100%;background:#fff}
+  .tile img{width:100%;height:70px;max-height:70px;object-fit:cover;border-radius:.25rem}
+  .tile.tall img{height:70px}
+  .tile .sub{color:var(--ma-green);font-size:15px}
+  .rate,.tile .sub.rate{font-size:16px;font-weight:600;color:var(--ma-navy)}
+  .box{border:1px solid #d8e4ee;border-radius:.35rem;padding:.4rem;background:#fff}
+  .promo-img{width:100%;height:150px;max-height:150px;object-fit:cover;border-radius:.25rem}
+  .promo-car img{width:100%;height:360px;object-fit:cover;border-radius:.25rem}
+  .carousel-control-prev,.carousel-control-next{bottom:auto;height:150px}
+  .promo-car .carousel-control-prev,.promo-car .carousel-control-next{height:360px}
+  .dots{position:static;margin:.5rem 0 0}.dots [data-bs-target]{background-color:var(--ma-navy)}
+  .panel form,.panel form .small,.panel form .form-control,.panel form .form-select,.panel form .btn{font-size:13px}
+  .hdr{padding-top:8px;padding-bottom:8px}@media(min-width:992px){.hdr .row{min-height:64px}}
+  .panel-link{margin-top:auto;font-size:15px;color:var(--ma-navy);text-decoration:none;display:block;padding:.6rem .25rem .2rem}
+  .badge-off{position:absolute;top:8px;left:8px;background:#d62828;color:#fff;font-size:.75rem;padding:.15rem .5rem;border-radius:.25rem}
+  .promo img{width:100%;height:100%;min-height:300px;object-fit:cover;border-radius:.35rem}
+  
+
+.promo-wrap{position:relative}
+  .promo-track{display:flex;gap:.5rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+  .promo-track::-webkit-scrollbar{display:none}
+  .promo-slide{flex:0 0 100%;scroll-snap-align:start}
+  @media(min-width:768px){.promo-slide{flex-basis:calc(50% - .25rem)}}
+  .promo-slide img{display:block;width:100%;height:auto;aspect-ratio:7/10;object-fit:contain;border-radius:.25rem}
+  .promo-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:36px;height:36px;border-radius:50%;padding:0;border:0;background:rgba(11,74,148,.9);color:#fff}
+  .promo-nav.prev{left:6px}.promo-nav.next{right:6px}
+  .dropzone{background:#e3f0fb;border:1px dashed #9fc3e3;border-radius:.35rem;text-align:center;padding:1.4rem .5rem;font-size:.85rem}
+  .map-box{background:#e9eef2;border-radius:.35rem;min-height:210px;overflow:hidden}
+  .map-box img{width:100%;height:100%;object-fit:cover}
+  .footer-main{background:#F1F8FC}
+  .footer-main a{color:#4a5a6a;text-decoration:none;font-size:.88rem;display:block;margin:.45rem 0}
+  .footer-main h4{font-size:.95rem;color:var(--ma-navy);font-weight:600}
+  .footer-bar{background:var(--ma-navy);color:#fff;font-size:.85rem}
+  .footer-bar a{color:#fff;text-decoration:none;margin:0 .35rem}
+
+  /* ================= 2. SHARED HOVER EFFECTS (home + diagnostics) ================= */
+  /* Buttons (page content only, header Login button is unchanged) */
+  main .btn-navy,.tile,.box,.panel-link,.hero-card img{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background-color .2s ease}
+  main .btn-navy:hover{transform:translateY(-1px);box-shadow:0 4px 10px rgba(6,75,143,.35)}
+  main .btn-navy:active{transform:translateY(0)}
+  /* Home page cards: tiles lift with a soft shadow */
+  .tile:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(6,75,143,.16);border-color:#9fc3e3}
+  /* Home hero cards: image zooms slowly (card itself stays put, the carousel track clips overflow) */
+  .hero-card:hover img{transform:scale(1.05)}
+  /* Panel links: colour change + underline */
+  .panel-link:hover{color:#083a75;text-decoration:underline}
+  @media(prefers-reduced-motion:reduce){main .btn-navy,.tile,.box,.panel-link,.hero-card img{transition:none}.tile:hover,.hero-card:hover img,main .btn-navy:hover{transform:none}}
+
+  /* ================= 3. DIAGNOSTICS PAGE STYLES (diagnostics.html only) ================= */
+  .lab-hero{background:linear-gradient(135deg,var(--ma-navy) 0%,#0b6fc2 100%);color:#fff;padding-top:24px;padding-bottom:24px} /* header section: 24px top/bottom (use 16px for tighter) */
+  .lab-hero h1{font-size:1.9rem;font-weight:600}
+  .lab-hero .chip{display:inline-block;background:rgba(255,255,255,.18);color:#fff;font-size:.85rem;font-weight:500;padding:.25rem .75rem;border-radius:2rem}
+  .lab-hero .btn-white{background:#fff;color:var(--ma-navy);border:0;font-weight:500}
+  .lab-hero img{width:100%;max-height:230px;object-fit:cover;border-radius:.5rem}
+  .lab-hero img{width:100%;max-height:230px;object-fit:contain;border-radius:0}
+  .search-pill{border-radius:2rem;background:#fff;border:0}
+  .search-pill .form-control,.search-pill .input-group-text{background:#fff;border:0}
+  .concern{display:flex;align-items:center;gap:.6rem;background:var(--ma-sky);border-radius:.4rem;padding:.6rem .75rem;font-weight:500;height:100%;color:var(--ma-ink);text-decoration:none}
+  .concern .ico{flex:0 0 40px;height:40px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:.4rem;color:var(--ma-navy);font-size:1.2rem}
+  .pkg{background:#fff;border:1px solid #d8e4ee;border-radius:.4rem;padding:.75rem;height:100%;display:flex;flex-direction:column}
+  .pkg .pkg-ico{flex:0 0 48px;height:48px;width:48px;display:flex;align-items:center;justify-content:center;background:var(--ma-sky);border-radius:.4rem;color:var(--ma-navy);font-size:1.3rem;overflow:hidden}
+  .pkg .pkg-ico img{width:100%;height:100%;object-fit:cover}
+  .pkg .pkg-name{font-weight:500;font-size:15px;line-height:1.25}
+  .pkg .pkg-meta{font-size:13px;color:#6b7a89}
+  .tag-report{display:inline-block;background:#fff3cd;color:#7a5a00;font-size:12px;font-weight:500;padding:.1rem .5rem;border-radius:.3rem}
+  .pkg .mrp{font-size:12px;color:#8a97a6}
+  .badge-pct{background:var(--ma-green);color:#fff;font-size:11px;font-weight:600;padding:.1rem .4rem;border-radius:.25rem}
+  .step-ico{flex:0 0 56px;height:56px;display:flex;align-items:center;justify-content:center;background:var(--ma-sky);border-radius:.5rem;color:var(--ma-navy);font-size:1.5rem}
+  .orders-bar{display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid #d8e4ee;border-radius:.4rem;padding:1rem 1.25rem;color:var(--ma-ink);text-decoration:none;font-weight:600}
+  .orders-bar .ico{flex:0 0 44px;height:44px;display:flex;align-items:center;justify-content:center;background:var(--ma-sky);border-radius:.4rem;color:var(--ma-navy);font-size:1.3rem}
+  .banner-car img{width:100%;height:360px;object-fit:cover;border-radius:.5rem}
+  .banner-car .carousel-control-prev,.banner-car .carousel-control-next{height:360px;width:auto;padding:0 .5rem}
+  .banner-car .carousel-control-prev-icon,.banner-car .carousel-control-next-icon{background-color:rgba(11,74,148,.85);border-radius:50%;background-size:50%;width:36px;height:36px}
+  .banner-car img{width:100%;height:auto;aspect-ratio:1440/500;object-fit:cover;border-radius:.5rem}
+@media(max-width:1199px){.banner-car img{aspect-ratio:1024/450}}
+@media(max-width:767px){.banner-car img{aspect-ratio:750/600}}
+
+  /* Section title: same small size (1.15rem, as home page panels) for "Doctors Curated Health Concerns" and "How to Book a Lab Test" */
+  .panel .section-title{font-size:1.15rem;font-weight:600}
+  /* Hover effects: cards and buttons */
+  .pkg,.concern,.orders-bar,.lab-hero .btn-white{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background-color .2s ease}
+  .pkg:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(6,75,143,.16);border-color:#9fc3e3}
+  .concern:hover{transform:translateY(-2px);background:#d3eafa;box-shadow:0 6px 14px rgba(6,75,143,.12);color:var(--ma-navy)}
+  .orders-bar:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(6,75,143,.12);border-color:#9fc3e3;color:var(--ma-navy)}
+  .lab-hero .btn-white:hover{background:var(--ma-sky);color:var(--ma-navy);transform:translateY(-1px);box-shadow:0 4px 10px rgba(0,0,0,.2)}
+  @media(prefers-reduced-motion:reduce){.pkg,.concern,.orders-bar,.lab-hero .btn-white{transition:none}.pkg:hover,.concern:hover,.orders-bar:hover,.lab-hero .btn-white:hover{transform:none}}
+  @media(max-width:767px){.lab-hero h1{font-size:1.5rem}.banner-car img{height:220px}.banner-car .carousel-control-prev,.banner-car .carousel-control-next{height:220px}}

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyAvera – Your Connected Healthcare Network</title>
+<!-- Bootstrap 5 CSS + Bootstrap Icons + Inter font -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===== Utility bar fw-semibold===== -->
+<div class="bg-sky small">
+  <div class="container-fluid page-wrap d-flex flex-wrap justify-content-between py-2 gap-2">
+    <nav class="d-flex gap-3 text-navy" aria-label="Audience">
+      <a class="text-second  text-decoration-none" href="#">For Patients</a>
+      <a class="text-second text-decoration-none" href="#">For Clinics</a>
+      <a class="text-second text-decoration-none d-none d-sm-inline" href="#">For Laboratories</a>
+      <a class="text-second text-decoration-none d-none d-sm-inline" href="#">About Us</a>
+    </nav>
+    <div class="d-flex gap-3 text-navy">
+      <span class="text-danger"><i class="bi bi-telephone"></i> +603-0000 0000</span>
+      <span class="d-none d-md-inline"><i class="bi bi-headset"></i> Care Concierge</span>
+      <span class="d-none d-md-inline"><i class="bi bi-globe2"></i> EN (US)</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Header: logo, location, search, login ===== -->
+<header class="bg-white">
+  <div class="container-fluid page-wrap hdr">
+    <div class="row gx-3 gy-2 gy-lg-0 align-items-center">
+      <div class="col-6 col-lg-3">
+        <a href="index.html" class="text-decoration-none d-block">
+           <img src="images/myAveraBackground.png" class="img-fluid" style="max-height:56px" alt="MyAvera"> 
+          
+        </a>
+      </div>
+      <div class="col-6 col-lg-3 order-lg-last text-end">
+        <a href="#" class="btn btn-navy px-4"><i class="bi bi-person"></i> Login</a>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <label class="visually-hidden" for="city">City</label>
+        <div class="input-group"><span class="input-group-text bg-sky border-0"><i class="bi bi-geo-alt text-navy"></i></span>
+        <input id="city" list="myPlaces" class="form-control bg-sky border-0" placeholder="Select City/Clinic Area"><datalist id="myPlaces"><option value="Kuala Lumpur"><option value="Petaling Jaya"><option value="Shah Alam"><option value="Subang Jaya"><option value="Klang"><option value="Putrajaya"><option value="Cyberjaya"><option value="George Town, Penang"><option value="Johor Bahru"><option value="Ipoh"><option value="Melaka"><option value="Seremban"><option value="Kuching"><option value="Kota Kinabalu"><option value="Kuantan"><option value="Alor Setar"></datalist></div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <label class="visually-hidden" for="q">Search</label>
+        <div class="input-group"><span class="input-group-text bg-sky border-0"><i class="bi bi-search"></i></span>
+        <input id="q" class="form-control bg-sky border-0" placeholder="Search Doctors, Tests, Medicines,.."></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Responsive navbar (collapses on mobile) ===== -->
+  <nav class="navbar navbar-expand-lg bg-sky topnav py-0" aria-label="Main">
+    <div class="container-fluid page-wrap">
+      <button class="navbar-toggler my-2" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <span class="navbar-text d-lg-none fw-semibold text-navy">Browse services</span>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav w-100 justify-content-lg-center py-2">
+          <li class="nav-item"><a class="nav-link" href="#">Clinics &amp; Doctors</a></li>
+          <li class="nav-item"><a class="nav-link" href="diagnostics.html">Diagnostics Labs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Pharmacies Meds</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Physiotherapy &amp; Rehab</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Nursing Home Care</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Alternative Wellness</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Medical Transport</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Allied Health Supplies</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="bg-sky pb-4">
+<div class="container-fluid page-wrap pt-3">
+
+  <!-- ===== Hero cards ===== -->
+  <section aria-label="Featured services" class="mb-3 position-relative">
+    <div class="hero-track" id="heroTrack">
+      <div class="hero-slide">
+        <article class="hero-card bg-white"><img class="img-fluid" src="images/HomeCare.png" alt="Home care nurse">
+          <div class="body"><h2>Home Care, Delivered</h2><p class="mb-1">Nursing &amp; healthcare support at home</p><div class="price">From RM120</div>
+          <a href="#" class="btn btn-navy btn-sm mt-auto align-self-start">Book Home Care <i class="bi bi-calendar-check"></i></a></div></article>
+      </div>
+      <div class="hero-slide">
+        <article class="hero-card bg-white"><img class="img-fluid" src="images/labTest.png" alt="Blood sample tube">
+          <div class="body"><h2>Health Checks Made Simple</h2><p class="mb-1">Lab tests, health screenings &amp; home blood collection.</p><div class="price">From RM45</div>
+          <a href="#" class="btn btn-navy btn-sm mt-auto align-self-start">Book a Test <i class="bi bi-calendar-check"></i></a></div></article>
+      </div>
+      <div class="hero-slide">
+        <article class="hero-card bg-white"><img class="img-fluid" src="images/Physio.png" alt="Physiotherapy session">
+          <div class="body"><h2>Move Better. Live Better.</h2><p class="mb-1">Physiotherapy sessions &amp; rehabilitation packages.</p><div class="price">From RM99</div>
+          <a href="#" class="btn btn-navy btn-sm mt-auto align-self-start">Book Now <i class="bi bi-calendar-check"></i></a></div></article>
+      </div>
+      <div class="hero-slide">
+        <article class="hero-card bg-white"><img class="img-fluid" src="images/Doctor.png" alt="Doctor with stethoscope">
+          <div class="body"><h2>Talk to a Doctor Online</h2><p class="mb-1">Consult trusted doctors from wherever you are.</p><div class="price">From RM50</div>
+          <a href="#" class="btn btn-navy btn-sm mt-auto align-self-start">Book Online <i class="bi bi-calendar-check"></i></a></div></article>
+      </div>
+      <div class="hero-slide">
+        <article class="hero-card bg-white"><img class="img-fluid" src="images/Rehub.png" alt="Rehab care">
+          <div class="body"><h2>Recover With Confidence</h2><p class="mb-1">Personalised rehab &amp; recovery care</p><div class="price">From RM100</div>
+          <a href="#" class="btn btn-navy btn-sm mt-auto align-self-start">Book Now <i class="bi bi-calendar-check"></i></a></div></article>
+      </div>
+    </div>
+    <button type="button" class="btn btn-light hero-nav prev d-xl-none" data-hero="-1" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+    <button type="button" class="btn btn-light hero-nav next d-xl-none" data-hero="1" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+  </section>
+
+  <!-- ===== Row 1: categories, same-day, screening, quick book ===== -->
+  <div class="row g-3 mb-3">
+    <section class="col-12 col-md-6 col-xl-3" aria-labelledby="h-cat">
+      <div class="panel"><h3 id="h-cat">Healthcare Services by Category</h3>
+        <div class="row g-2">
+          <div class="col-6"><div class="tile tall"><img class="img-fluid" src="images/phleopomist.png" alt="">Phlebotomists</div></div>
+          <div class="col-6"><div class="tile tall"><img class="img-fluid" src="images/lab-blood.png" alt="">Lab blood test</div></div>
+          <div class="col-6"><div class="tile tall"><img class="img-fluid" src="images/Doctor.png" alt="">Clinics</div></div>
+          <div class="col-6"><div class="tile tall"><img class="img-fluid" src="images/home-physio.png" alt="">Home Physio care</div></div>
+        </div>
+        <a class="panel-link" href="#">See all specialist →</a></div>
+    </section>
+
+    <section class="col-12 col-md-6 col-xl-3" aria-labelledby="h-same">
+      <div class="panel"><h3 id="h-same">Same-day health packages</h3>
+        <p class="small text-secondary px-1 mb-2">Home Sample Collection • Get it in 12 hrs</p>
+        <!-- Promo carousel: add more .carousel-item blocks for new offers -->
+        <div id="sameDay" class="carousel slide box flex-grow-1" data-bs-ride="carousel">
+          <div class="carousel-inner"><div class="carousel-item active"><div class="position-relative"><span class="badge-off">Up to 45% Off</span><img class="d-block promo-img" src="https://picsum.photos/seed/wellness/500/300" alt="Avera Smart Wellness panel"></div>
+        <div class="mt-1 fw-medium">Avera Smart Wellness panel</div><div class="text-secondary">Includes 74 Vital Bio-Markers</div>
+        <div class="d-flex justify-content-between mt-1"><span class="rate">From ₹1499<s class="text-secondary fw-normal"> ₹1499</s></span><span class="text-secondary">Free phlebotomy visit</span></div></div><div class="carousel-item"><div class="position-relative"><span class="badge-off">Home visit</span><img class="d-block promo-img" src="https://picsum.photos/seed/homecare/500/300" alt="Book a Home Care"></div>
+        <div class="mt-1 fw-medium">Book a Home Care</div><div class="text-secondary">Nurse visits, injections &amp; wound dressing at home</div>
+        <div class="d-flex justify-content-between mt-1"><span class="rate">From RM120</span><span class="text-secondary">Same-day booking</span></div></div><div class="carousel-item"><div class="position-relative"><span class="badge-off">New</span><img class="d-block promo-img" src="https://picsum.photos/seed/yoga/500/300" alt="Check Alternative Yoga Therapy"></div>
+        <div class="mt-1 fw-medium">Check Alternative Yoga Therapy</div><div class="text-secondary">Guided yoga &amp; wellness sessions</div>
+        <div class="d-flex justify-content-between mt-1"><span class="rate">From RM80</span><span class="text-secondary">Certified instructors</span></div></div></div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#sameDay" data-bs-slide="prev" aria-label="Previous"><span class="carousel-control-prev-icon"></span></button>
+          <button class="carousel-control-next" type="button" data-bs-target="#sameDay" data-bs-slide="next" aria-label="Next"><span class="carousel-control-next-icon"></span></button>
+          <div class="carousel-indicators dots"><button type="button" data-bs-target="#sameDay" data-bs-slide-to="0" class=active aria-label="Slide 1"></button><button type="button" data-bs-target="#sameDay" data-bs-slide-to="1" aria-label="Slide 2"></button><button type="button" data-bs-target="#sameDay" data-bs-slide-to="2" aria-label="Slide 3"></button></div>
+        </div>
+        <a class="panel-link" href="#">Book same-day diagnostic slots →</a></div>
+    </section>
+
+    <section class="col-12 col-md-6 col-xl-3" aria-labelledby="h-pop">
+      <div class="panel"><h3 id="h-pop">Popular Screening Packages</h3>
+        <div class="row g-2">
+          <div class="col-6"><div class="tile"><img class="img-fluid" src="images/labTest.png" alt="">Cardiac Profile<div class="sub rate">From ₹89</div></div></div>
+          <div class="col-6"><div class="tile"><img class="img-fluid" src="images/first-aid.png" alt="">Diabetic Check<div class="sub rate">From ₹49</div></div></div>
+          <div class="col-6"><div class="tile"><img class="img-fluid" src="images/women-wellness.png" alt="">Women's wellness<div class="sub rate">From ₹129</div></div></div>
+          <div class="col-6"><div class="tile"><img class="img-fluid" src="images/lab-blood.png" alt="">popular package all<div class="sub rate">From ₹699</div></div></div>
+        </div>
+        <a class="panel-link" href="#">Explore diagonistic Packages →</a></div>
+    </section>
+
+    <section class="col-12 col-md-6 col-xl-3" aria-labelledby="h-quick">
+      <div class="panel"><h3 id="h-quick">Quick Book: Lab Screening</h3>
+        <form class="border rounded p-2" onsubmit="return false">
+          <p class="mb-2">Select clinical panel and dispatch preference for same-week slot</p>
+          <div class="input-group input-group-sm mb-2"><span class="input-group-text"><i class="bi bi-clipboard2-pulse "></i></span><select class="form-select" aria-label="Panel"><option>Executive Wellness Profile (52 Tests)</option></select></div>
+          <div class="input-group input-group-sm mb-2"><span class="input-group-text"><i class="bi bi-house-heart "></i></span><select class="form-select" aria-label="Type"><option>Home Phlebotomy</option><option>Walk-in Lab</option></select></div>
+          <div class="row gx-2 mb-2"><div class="col-7"><div class="input-group input-group-sm "><span class="input-group-text"><i class="bi bi-calendar-event "></i></span><input type="date" class="form-control" value="2026-09-22" aria-label="Date"></div></div><div class="col-5"><div class="input-group input-group-sm "><span class="input-group-text"><i class="bi bi-clock "></i></span><select class="form-select" aria-label="Time slot"><option>09:00 AM</option><option>11:00 AM</option><option>02:00 PM</option><option>04:00 PM</option></select></div></div></div>
+          <button class="btn btn-navy btn-sm w-100">Find Available Slots</button>
+        </form>
+        <a class="panel-link" href="#">Book same-day diagnostic slots →</a></div>
+    </section>
+  </div>
+
+  <!-- ===== Row 2: promos, marketplace, prescription ===== -->
+  <div class="row g-3 mb-3">
+ <section class="col-12 col-xl-6" aria-label="Promotions">
+  <div class="panel p-2">
+    <div class="border rounded p-2 flex-grow-1">
+
+      <div class="promo-wrap">
+        <div class="promo-track" id="promoTrack">
+
+          <div class="promo-slide">
+            <picture>
+              <source media="(max-width:767px)" srcset="images/promo-mobile.png">
+              <source media="(max-width:1199px)" srcset="images/promo-tablet.png">
+              <img src="images/promo-desktop.png" alt="Special Promo">
+            </picture>
+          </div>
+
+          <div class="promo-slide">
+            <picture>
+              <source media="(max-width:767px)" srcset="images/poster-mobile.png">
+              <source media="(max-width:1199px)" srcset="images/poster-tablet.png">
+              <img src="images/poster-desktop.png" alt="Second promo">
+            </picture>
+          </div>
+
+          <div class="promo-slide">
+            <picture>
+              <source media="(max-width:767px)" srcset="images/poster-mobile.png">
+              <source media="(max-width:1199px)" srcset="images/poster-tablet.png">
+              <img src="images/poster-desktop.png" alt="Third promo">
+            </picture>
+          </div>
+
+        </div>
+
+        <button class="promo-nav prev" id="promoPrev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+        <button class="promo-nav next" id="promoNext" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+      </div>
+
+    </div>
+  </div>
+</section>
+    <section class="col-12 col-md-6 col-xl-3" aria-labelledby="h-mkt">
+      <div class="panel"><h3 id="h-mkt">MyAvera Marketplace &amp; Deals</h3>
+        <div class="row g-2">
+          <div class="col-6"><div class="tile"><img class="img-fluid" src="images/Doctor.png" alt="">Prescription Medicines<div class="sub offer">Upload Doctor Rx</div></div></div>
+          <div class="col-6"><div class="tile"><img class="img-fluid" src="images/lipid.png" alt="">Nutrient<div class="sub offer">25%</div></div></div>
+          <div class="col-6"><div class="tile"><img class="img-fluid" src="images/pressure.png" alt="">Blood Glucose<div class="sub offer">min upto 30%</div></div></div>
+          <div class="col-6"><div class="tile"><img class="img-fluid" src="images/first-aid.png" alt="">Wound &amp; First Aid<div class="sub offer">Essential Deals</div></div></div>
+        </div>
+        <a class="panel-link" href="#">Upload Doctor E-Prescription &amp; Order →</a></div>
+    </section>
+    <section class="col-12 col-md-6 col-xl-3" aria-labelledby="h-up">
+      <div class="panel d-flex flex-column"><h3 id="h-up">Upload &amp; Refill Prescription</h3>
+        <p class="small text-secondary px-1">Snap your doctor's script. Verified by licensed pharmacists for cold-chain home dispatch.</p>
+        <div class="dropzone mb-3"><i class="bi bi-cloud-arrow-up fs-4 text-navy"></i><div>Drop image / PDF or tap to camera</div><div>Upload Prescription Now</div></div>
+        <button class="btn btn-navy btn-sm mx-2">Supports MOH &amp; private e-script</button>
+        <a class="panel-link mt-auto" href="#">Visit Pharmacy Stores →</a></div>
+    </section>
+  </div>
+
+  <!-- ===== Row 3: transport, providers, nearby ===== -->
+  <div class="row g-3">
+    <section class="col-12 col-md-6 col-xl-3" aria-labelledby="h-tr">
+      <div class="panel"><h3 id="h-tr">Non-Emergency Medical Transport</h3>
+        <form class="border rounded p-2" onsubmit="return false">
+          <p class="mb-2">Book safe and comfortable rides for non emergency medical need</p>
+          <div class="input-group input-group-sm mb-2"><span class="input-group-text"><i class="bi bi-geo-alt-fill text-success"></i></span><input class="form-control" placeholder="Pickup location" aria-label="Pickup location"></div>
+          <div class="input-group input-group-sm mb-2"><span class="input-group-text"><i class="bi bi-flag-fill text-danger"></i></span><input class="form-control" placeholder="Drop location" aria-label="Drop location"></div>
+          <div class="input-group input-group-sm mb-2"><span class="input-group-text"><i class="bi bi-person-wheelchair "></i></span><select class="form-select" aria-label="Vehicle"><option>Wheel Chair</option><option>Stretcher</option><option>Sedan</option></select></div>
+          <div class="row gx-2 mb-2"><div class="col-7"><div class="input-group input-group-sm "><span class="input-group-text"><i class="bi bi-calendar-event "></i></span><input type="date" class="form-control" value="2026-09-22" aria-label="Date"></div></div><div class="col-5"><div class="input-group input-group-sm "><span class="input-group-text"><i class="bi bi-clock "></i></span><select class="form-select" aria-label="Time slot"><option>09:00 AM</option><option>11:00 AM</option><option>02:00 PM</option><option>04:00 PM</option></select></div></div></div>
+          <button class="btn btn-navy btn-sm w-100">Book Transport</button>
+        </form>
+        <a class="panel-link" href="#">Book same-day diagnostic slots →</a></div>
+    </section>
+
+    <section class="col-12 col-md-6 col-xl-3" aria-labelledby="h-shop">
+      <div class="panel"><h3 id="h-shop">Shop from Trusted Providers</h3>
+        <div class="row g-2">
+          <div class="col-6"><div class="tile tall"><img class="img-fluid" src="images/avera.png" alt="">Avera Pharmacy<div class="sub">License #49281</div></div></div>
+          <div class="col-6"><div class="tile tall"><img class="img-fluid" src="images/pressure.png" alt="">My Lap Digonistics<div class="sub">License #45281</div></div></div>
+          <div class="col-6"><div class="tile tall"><img class="img-fluid" src="images/nurse.png" alt="">Care First Home &amp;rehub<div class="sub">checked staff</div></div></div>
+          <div class="col-6"><div class="tile tall"><img class="img-fluid" src="images/lab-blood.png" alt="">Avera central lab<div class="sub">License #49281</div></div></div>
+        </div>
+        <a class="panel-link" href="#">Visit All 32 Partner Facilities →</a></div>
+    </section>
+
+    <section class="col-12 col-xl-6" aria-labelledby="h-near">
+      <div class="panel"><h3 id="h-near">Healthcare Near You</h3>
+        <p class="small text-secondary px-1">Find trusted healthcare services around your location.</p>
+        <div class="border rounded p-2">
+          <div class="row g-2">
+            <div class="col-12 col-md-6">
+              <select id="citySel" class="form-select form-select-sm w-auto mb-2" aria-label="City"><option>Kuala Lumpur</option><option>Petaling Jaya</option><option>Shah Alam</option><option>Subang Jaya</option><option>Klang</option><option>Putrajaya</option><option>Cyberjaya</option><option>George Town, Penang</option><option>Johor Bahru</option><option>Ipoh</option><option>Melaka</option><option>Seremban</option><option>Kuching</option><option>Kota Kinabalu</option><option>Kuantan</option><option>Alor Setar</option></select>
+              <div class="d-flex flex-wrap gap-1 mb-2" role="group" aria-label="Filter">
+                <button class="btn btn-sm btn-primary">All</button><button class="btn btn-sm btn-outline-secondary">Doctors</button>
+                <button class="btn btn-sm btn-outline-secondary">Clinics</button><button class="btn btn-sm btn-outline-secondary">Lab</button><button class="btn btn-sm btn-outline-secondary">Pharmacy</button>
+              </div>
+              <div class="row g-2">
+                <div class="col-6"><div class="tile"><img class="img-fluid" src="images/women-wellness.png" alt="">Dr. Sarah<div class="sub">Available Today</div></div></div>
+                <div class="col-6"><div class="tile"><img class="img-fluid" src="images/consult.png" alt="">Avera Health Clinic<div class="sub">Open Until 8pm</div></div></div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6"><div class="map-box h-100"><iframe id="mapFrame" src="https://www.google.com/maps?q=Kuala+Lumpur&output=embed" class="w-100 h-100 border-0" style="min-height:220px" loading="lazy" referrerpolicy="no-referrer-when-downgrade"title="Healthcare providers map" allowfullscreen></iframe>
+</div></div>
+          </div>
+        </div></div>
+    </section>
+  </div>
+</div>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="footer-main py-4">
+    <div class="container-fluid page-wrap"><div class="row g-4">
+      <div class="col-12 col-lg-4">
+        <div class="col-6 col-lg-3">
+        <a href="index.html" class="text-decoration-none d-block">
+           <img src="images/myAveraBackground.png" class="img-fluid" style="max-height:56px" alt="MyAvera"> 
+          
+        </a>
+      </div>
+        <p class="small text-secondary mt-3">Your Connected Healthcare Network Healthcare services, providers and products in one connected platform.</p>
+        <a href="#" class="btn btn-dark btn-sm d-inline-block me-1"><i class="bi bi-apple"></i> App Store</a>
+        <a href="#" class="btn btn-dark btn-sm d-inline-block"><i class="bi bi-google-play"></i> Google play</a>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2"><h4>For Patients</h4><a href="#">Book a Test</a><a href="#">Find a Doctor</a><a href="#">Home Care</a><a href="#">Pharmacy</a><a href="#">Upload Prescription</a><a href="#">MyAvera Account</a></div>
+      <div class="col-6 col-md-3 col-lg-2"><h4>Healthcare Providers</h4><a href="#">For Clinics</a><a href="#">For Laboratories</a><a href="#">For Pharmacies</a><a href="#">For Doctors</a><a href="#">For Partners</a><a href="#">Become a Provider</a></div>
+      <div class="col-6 col-md-3 col-lg-2"><h4>Marketplace</h4><a href="#">Health Packages</a><a href="#">Medicines</a><a href="#">Medical Devices</a><a href="#">Wellness</a><a href="#">Home Care</a><a href="#">Promotions</a></div>
+      <div class="col-6 col-md-3 col-lg-2"><h4>Support</h4><a href="#">Help Centre</a><a href="#">Contact Us</a><a href="#">FAQS</a><a href="#">Track Order</a><a href="#">Report Issue</a><a href="#">Privacy</a></div>
+    </div></div>
+  </div>
+  <div class="footer-bar text-center py-3">© 2026 MyAvera <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a><a href="#">Disclaimer</a></div>
+</footer>
+
+<!-- Hero carousel arrows -->
+
+<!-- Bootstrap 5 JS bundle (needed for the navbar toggle) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const track=document.getElementById('heroTrack');
+  document.querySelectorAll('[data-hero]').forEach(b=>b.addEventListener('click',()=>{
+    const step=track.querySelector('.hero-slide').offsetWidth+16;
+    track.scrollBy({left:b.dataset.hero*step});
+  }));
+</script>
+<script>
+  /* Active nav link: navy colour only */
+  const navLinks=document.querySelectorAll('.topnav .nav-link');
+  navLinks.forEach(l=>l.addEventListener('click',()=>{navLinks.forEach(x=>x.classList.remove('active'));l.classList.add('active')}));
+
+  /* City dropdown updates the Google map */
+  document.getElementById('citySel').addEventListener('change', e => {
+    document.getElementById('mapFrame').src =
+      'https://www.google.com/maps?q=' + encodeURIComponent(e.target.value + ', Malaysia') + '&output=embed';
+  });
+
+  /* Promo carousel */
+  (() => {
+    const t = document.getElementById('promoTrack');
+    if (!t) return;
+    const go = d => {
+      const end = t.scrollLeft + t.clientWidth >= t.scrollWidth - 4;
+      if (d > 0 && end) t.scrollTo({ left: 0 });
+      else if (d < 0 && t.scrollLeft < 4) t.scrollTo({ left: t.scrollWidth });
+      else t.scrollBy({ left: d * (t.querySelector('.promo-slide').offsetWidth + 8) });
+    };
+    document.getElementById('promoPrev').onclick = () => go(-1);
+    document.getElementById('promoNext').onclick = () => go(1);
+    setInterval(() => { if (t.scrollWidth > t.clientWidth + 4) go(1); }, 4000);
+  })();
+</script>
+
+
+</body>
+</html>
